@@ -2,6 +2,18 @@
 
 ---
 
+## `v0.1.8-alpha` (2026-12-18) — Hard Hitter
+
+> 상세 문서 / Details: **[PatchNotes/v0.1.8-alpha.md](./PatchNotes/v0.1.8-alpha.md)**
+>
+> - **타격감 / Hit feedback**: 명중(주황)·치명타(노랑)·처치(빨강, 크게) 표시와 명중·처치 소리. / Amber hit, yellow crit and large crimson kill markers, plus hit and kill sounds.
+> - **던 / Dawn**: 피해 120, 최대 3명 관통. / 120 damage, pierces up to 3 enemies.
+> - **보스 / Bosses**: 체력 2.5배. / 2.5× HP.
+> - **기타 / Other**: 슈퍼히어로 랜딩은 10m 이상에서만, 데드아이 번개 제거, 수배판 홀로그램이 떠 보이던 버그 수정. / Superhero landing only at 10 m or higher, Deadeye lightning removed, floating wanted-board hologram fixed.
+> - **검증 / Verified**: 격리 Play Mode 0건 실패, Roslyn **`EXIT 0`**.
+
+---
+
 ## `v0.1.7.1-alpha` (2026-12-18) — v0.1.7 fix
 
 > 상세 문서 / Details: **[PatchNotes/v0.1.7.1-alpha.md](./PatchNotes/v0.1.7.1-alpha.md)**
