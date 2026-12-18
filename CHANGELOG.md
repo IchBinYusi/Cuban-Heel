@@ -9,7 +9,7 @@
 > - **원정 보고서 / Expedition Report**: 성공·실패 정산, 전투 통계, 보너스, 경험치와 레벨업, 보스 전리품 상자. 중복 지급 없음. / Success and failure settlement, combat stats, bonuses, XP and level-ups, boss spoils crates. Never pays twice.
 > - **미스터리 상자 / Mystery Crates**: 1개 900 SC, 5개 4,050 SC. 확률 공개, 확정 보상(10개 안에 영웅 이상, 40개 안에 전설 이상). / 900 SC each or 4,050 SC for 5. Odds shown; guaranteed Epic within 10, Legendary within 40.
 > - **경제 / Economy**: 업그레이드·설계도 가격 약 2.5~3배. / Upgrade and blueprint prices up about 2.5–3×.
-> - **UI**: 메뉴와 팝업 창을 새 인디 스타일로 다시 디자인, 창 애니메이션과 효과음. / Menus and popups redesigned in a new indie style, with animation and sound.
+> - **UI**: 메뉴와 팝업 창을 굵직한 인디 스타일로 다시 디자인, 창 애니메이션과 효과음. 상자·무기·초상화는 2D 그림 대신 3D 모델에 도트 필터를 입혀 표시. / Menus and popups redesigned in a bold indie style, with animation and sound. Crates, weapons and portraits are now 3D models with a pixel filter instead of 2D art.
 > - **버그 / Bugs**: 33건 수정(높음 8). / 33 fixed (8 high severity).
 > - **검증 / Verified**: 격리 Play Mode 4,145개 검사 실패 0건, Roslyn **`EXIT 0`**.
 
