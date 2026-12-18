@@ -2,6 +2,15 @@
 
 ---
 
+## `v0.1.7.1-alpha` (2026-12-18) — v0.1.7 fix
+
+> 상세 문서 / Details: **[PatchNotes/v0.1.7.1-alpha.md](./PatchNotes/v0.1.7.1-alpha.md)**
+>
+> - **샷건 / Shotgun**: 전투 자세만 사용(편한 자세는 꺼 두고 코드는 남김), 총을 약 8cm 당겨서 엄지손가락까지만 보이게. / Combat pose only (relaxed pose switched off, code kept); the gun is pulled back about 8 cm so the view ends at the thumb.
+> - **검증 / Verified**: 격리 Play Mode 99개 항목 0건 실패, Roslyn **`EXIT 0`**.
+
+---
+
 ## `v0.1.7-alpha` (2026-12-18) — Red Eye
 
 > 상세 문서 / Details: **[PatchNotes/v0.1.7-alpha.md](./PatchNotes/v0.1.7-alpha.md)**
