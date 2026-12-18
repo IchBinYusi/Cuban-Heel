@@ -2,6 +2,17 @@
 
 ---
 
+## `v0.1.7-alpha` (2026-12-18) — Red Eye
+
+> 상세 문서 / Details: **[PatchNotes/v0.1.7-alpha.md](./PatchNotes/v0.1.7-alpha.md)**
+>
+> - **1인칭 / First person**: 원래의 기계팔·사람 팔 복구, 총은 오른쪽 아래에서 조준점을 향함, 팔꿈치를 굽힌 자세, 낮은 장전, 샷건 전투·편한 자세. / Original mechanical and human arms are back; the gun sits low right and points at the crosshair; bent elbows; low reloads; shotgun combat and relaxed holds.
+> - **데드아이 / Deadeye**: 준비되면 산호빛 빨강과 번개, 탄약 부족은 회색·빨강 깜빡임. / Coral red with crackling lightning when ready; grey/red flicker when out of ammo.
+> - **초상화 / Portrait**: 3D 모델을 실시간 도트 렌더링, 고개 돌리기·목 풀기, 피격 반응. / Live 3D pixel bust that turns its head, stretches its neck and reacts to hits.
+> - **검증 / Verified**: 격리 Play Mode 0건 실패, Roslyn **`EXIT 0`**.
+
+---
+
 ## `v0.1.6-alpha` (2026-12-18) — Iron Grip
 
 > 상세 문서 / Details: **[PatchNotes/v0.1.6-alpha.md](./PatchNotes/v0.1.6-alpha.md)**
