@@ -2,6 +2,16 @@
 
 ---
 
+## `v0.1.9-alpha` (2026-12-18) — Loading Gate
+
+> 상세 문서 / Details: **[PatchNotes/v0.1.9-alpha.md](./PatchNotes/v0.1.9-alpha.md)**
+>
+> - **던 장전 / Dawn reload**: 로딩 게이트 방식으로 한 발씩 장전합니다(6발 0.9초, 2발 0.42초). 장전 중 쏘면 넣은 탄까지 쏠 수 있고, 장전이 끊겨도 넣은 탄은 남습니다. / Loading-gate reload, one round at a time (6 rounds in 0.9 s, 2 in 0.42 s). Fire mid-reload with the rounds already in; loaded rounds stay if the reload is interrupted.
+> - **장전음 / Reload sounds**: 묵직한 쇳소리 8종. / 8 heavy steel sounds.
+> - **검증 / Verified**: 격리 Play Mode 218개 항목 실패 0건, Roslyn **`EXIT 0`**.
+
+---
+
 ## `v0.1.8-alpha` (2026-12-18) — Hard Hitter
 
 > 상세 문서 / Details: **[PatchNotes/v0.1.8-alpha.md](./PatchNotes/v0.1.8-alpha.md)**
