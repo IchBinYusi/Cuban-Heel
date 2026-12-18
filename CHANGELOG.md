@@ -2,6 +2,20 @@
 
 ---
 
+## `v0.1.6-alpha` (2026-12-18) — Iron Grip
+
+> 상세 문서 / Details: **[PatchNotes/v0.1.6-alpha.md](./PatchNotes/v0.1.6-alpha.md)**
+>
+> - **1인칭 그립 / FPS grip**: 손가락이 손잡이를 감싸고, 팔뚝이 오른쪽 아래에서 약 42°로 올라옴, 양손 같은 장갑. / Fingers wrap the grip, the forearm rises from the bottom right at ~42°, matching gloves.
+> - **데드아이 / Deadeye**: 가장 가까운 적부터 표적. / Nearest enemies first.
+> - **장전 / Reloads**: 더스트메이커 모델 무기 전체에 새 실린더 장전, 샷건 장전을 새로 제작. / New cylinder reload on every Dustmaker-model gun; rebuilt shotgun reloads.
+> - **착지 / Landing**: 높은 곳에서 떨어지면 슈퍼히어로 착지와 화면 흔들림. / Superhero landing and screen shake after big drops.
+> - **수배판 / Wanted board**: 커서 방식, 공략 문구 삭제, 포스터 2:3 비율. / Cursor, no enemy tips, posters at 2:3.
+> - **기타 / Other**: Pretendard 글꼴, 다음 구역 길목의 초록 박스 제거. / Pretendard font; green box on the path to the next area removed.
+> - **검증 / Verified**: 격리 Play Mode 0건 실패, Roslyn **`EXIT 0`**.
+
+---
+
 ## `v0.1.5-alpha` (2026-12-18) — Hard Light
 
 > 상세 문서 / Details: **[PatchNotes/v0.1.5-alpha.md](./PatchNotes/v0.1.5-alpha.md)**
