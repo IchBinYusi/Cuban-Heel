@@ -2,7 +2,7 @@
 
 ---
 
-## `v0.3.0-alpha` (미출시 / unreleased)
+## `v0.3.0-alpha` (2026-12-19)
 
 > 상세 문서 / Details — [PatchNotes/v0.3.0-alpha.md](./PatchNotes/v0.3.0-alpha.md)
 
