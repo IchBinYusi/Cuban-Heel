@@ -6,6 +6,12 @@
 
 > 상세 문서 / Details — [PatchNotes/v0.3.0-alpha.md](./PatchNotes/v0.3.0-alpha.md)
 
+- **업데이트 / Update (2026-12-19)** — 살롱에서 붉은 특전 게시판을 보고 F를 누르거나 Tab 무기고에서 열 수 있습니다. 첫 선택과 미사용 토큰을 알리는 표식을 추가했습니다. / Open the glowing saloon Perk Board with F or from the Tab Armory. A pulsing marker signals a first choice or unspent tokens.
+- **사격과 보급 / Gunplay and supplies** — 전 총기 지향사격 탄 퍼짐을 줄이고 예비탄과 부족한 탄약 보급을 늘렸습니다. 더스트메이커 예비탄은 무제한입니다. / Tighter hip fire, larger reserves, adaptive ammo drops and unlimited Dustmaker reserve.
+- **래틀러 / Rattler** — 탄약 부족 시 상자 보급량을 늘리고, 다른 총을 쓸 수 없는 방어전에서는 웨이브 사이에도 예비탄을 보충합니다. / Larger low-reserve crate pickups and limited between-wave relief when no backup gun is usable.
+- **동작과 효과음 / Motion and audio** — 자동화기 탄창·장전 손잡이와 그레이브디거 급탄 벨트, 아킴보 교차 반동과 손별 장전, 샷건 삽탄 중단을 개선했습니다. 이동 중 재장전할 때 총이 조준점을 덜 가립니다. 총성·발걸음·타격음에 변화를 주고 음량을 조정했습니다. / Moving magazines, charging handles and Gravedigger belt, alternating Akimbo recoil, staggered reloads and interruptible shell loading. Reduced sway when reloading on the move. Rebalanced the mix and varied gunshots, steps and impacts.
+- **안정성 / Stability** — 특전 연출과 궁극기의 일시 정지, 피날레 중 사망, 웹 저장 복구와 저장 실패 시 장비·SC 처리를 수정하고 첫 출격 부하를 나눴습니다. / Fixed pause and death handling for perks, recovery of web saves and failed inventory transactions. Spread the first deployment work across frames.
+
 - **특전 / Perks** — 살롱 특전 게시판에서 데드아이와 아킴보 중 하나를 골라 장착합니다(살롱에서 무료 교체). 5레벨마다 장착 특전의 토큰을 받고, 기술 다섯 개를 해금하면 맨 위의 궁극기가 열립니다. 해금한 기술은 흰 문양이 붉게 타오릅니다. / Pick Deadeye or Akimbo on the saloon perk board and switch for free in the saloon. Every fifth level grants a token to the equipped perk, five skills open the ultimate at the top, and unlocked skills burn from white to red.
 - **아킴보 대상 / Akimbo guns** — 권총류와 래틀러, '무기 확장' 해금 시 샷건. / Pistols and the Rattler; shotguns with Weapon Expansion.
 - **웹 저장 / Browser saves** — 같은 브라우저에서 업데이트 후에도 진행 상황이 이어지고, 브라우저에 남은 이전 버전 기록은 가장 최근 것을 찾아 복구합니다. / Progress carries across updates in the same browser, and the newest earlier-version save still in the browser is recovered.
