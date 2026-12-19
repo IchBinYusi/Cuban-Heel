@@ -2,6 +2,17 @@
 
 ---
 
+## `v0.2.1-alpha` (2026-12-19)
+
+> 상세 문서 / Details: **[PatchNotes/v0.2.1-alpha.md](./PatchNotes/v0.2.1-alpha.md)**
+
+- **전투 HUD / Combat HUD** — 무기 비교를 조준점 아래로 옮기고 비교 색상을 선명하게 바꿨습니다. 레벨 바 위에 버프 아이콘을 추가하고 금고 잔액 자리에 현재 스탯을 표시합니다. 초상화에 어두운 3D 배경을 넣고 데드아이 키 표기는 `Q`로 간소화했습니다. / Weapon comparisons sit below the crosshair with clearer colors. Buff icons appear above the level bar, and live stats replace the bank balance in combat. The portrait has a dim 3D backdrop, and the Deadeye key label reads `Q`.
+- **무기고 / Armory** — 무기 슬롯을 드래그하거나 화살표로 정렬하고, 살롱에서 장착 무기를 교체하거나 보관할 수 있습니다. / Drag or use arrows to reorder weapons. Swap or stash equipped weapons in the saloon.
+- **던 장전 / Dawn reload** — 여섯 발 장전은 약 4.9초로, 한 발씩 넣는 동작이 느리고 묵직해졌습니다. 방아쇠로 장전을 중단할 수 있습니다. / A full six-round reload takes about 4.9 seconds with a slower, weightier rhythm. The trigger can still interrupt it.
+- **전리품 / Loot** — 상위 등급은 더 드물고 신화는 매우 희귀해졌습니다. / Higher tiers are rarer, and Mythic is extremely rare.
+
+---
+
 ## `v0.2.0-alpha` (2026-12-18) — Payday
 
 > 상세 문서 / Details: **[PatchNotes/v0.2.0-alpha.md](./PatchNotes/v0.2.0-alpha.md)**
