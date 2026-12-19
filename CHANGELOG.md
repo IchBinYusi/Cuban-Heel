@@ -2,6 +2,15 @@
 
 ---
 
+## `v0.3.0.1-alpha` (2026-12-20)
+
+> 상세 문서 / Details — [PatchNotes/v0.3.0.1-alpha.md](./PatchNotes/v0.3.0.1-alpha.md)
+
+- **특전 창 / Perk board** — 특전 창이 화면에 가려 멈춘 것처럼 보이던 문제를 고쳤습니다. 이제 I 스탯 창의 `특전 창으로 이동` 버튼으로 엽니다(살롱에서만 변경). / Fixed the perk board being hidden behind the game view. Open it from the I Stats window with `OPEN PERK BOARD` (changes in the saloon only).
+- **장전 동작 / Reloads** — 탄창 무기는 오른쪽으로 기울여 탄창 옆면을 쥐고 교체합니다. 그레이브디거는 탄통을 기관부에 장착하고, 던은 장전문으로 한 발씩, 더스트메이커는 왼손으로 실린더를 잡고 장전합니다. 샷건 왼손목을 곧게 폈습니다. / Magazine guns cant right and grip the magazine by its side. Gravedigger mounts its box, Dawn loads through the gate one round at a time, Dustmaker's left hand works the cylinder, and the shotgun wrist is straight.
+
+---
+
 ## `v0.3.0-alpha` (2026-12-19)
 
 > 상세 문서 / Details — [PatchNotes/v0.3.0-alpha.md](./PatchNotes/v0.3.0-alpha.md)
