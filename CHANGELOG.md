@@ -2,6 +2,15 @@
 
 ---
 
+## `v0.3.0.2-alpha` (2026-12-20)
+
+> 상세 문서 / Details — [PatchNotes/v0.3.0.2-alpha.md](./PatchNotes/v0.3.0.2-alpha.md)
+
+- **리볼버 / Revolvers** — 던, 더스트메이커, 리피터의 장전과 대기 동작을 v0.3.0으로 되돌렸습니다. / Dawn, Dustmaker and Repeater reloads and idle poses are back to v0.3.0.
+- **효과음 / Sound** — 하이눈 발사음, 샷건 삽탄음, 선다우너 탄창 제거·삽입음을 교체했습니다(모두 CC0). / New High Noon gunshot, shotgun shell load and Sundowner magazine sounds (all CC0).
+
+---
+
 ## `v0.3.0.1-alpha` (2026-12-20)
 
 > 상세 문서 / Details — [PatchNotes/v0.3.0.1-alpha.md](./PatchNotes/v0.3.0.1-alpha.md)
