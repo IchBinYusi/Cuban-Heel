@@ -2,6 +2,20 @@
 
 ---
 
+## `v0.3.0-alpha` (미출시 / unreleased)
+
+> 상세 문서 / Details — [PatchNotes/v0.3.0-alpha.md](./PatchNotes/v0.3.0-alpha.md)
+
+- **특전 / Perks** — 살롱 특전 게시판에서 데드아이와 아킴보 중 하나를 골라 장착합니다(살롱에서 무료 교체). 5레벨마다 장착 특전의 토큰을 받고, 기술 다섯 개를 해금하면 맨 위의 궁극기가 열립니다. 해금한 기술은 흰 문양이 붉게 타오릅니다. / Pick Deadeye or Akimbo on the saloon perk board and switch for free in the saloon. Every fifth level grants a token to the equipped perk, five skills open the ultimate at the top, and unlocked skills burn from white to red.
+- **아킴보 대상 / Akimbo guns** — 권총류와 래틀러, '무기 확장' 해금 시 샷건. / Pistols and the Rattler; shotguns with Weapon Expansion.
+- **웹 저장 / Browser saves** — 같은 브라우저에서 업데이트 후에도 진행 상황이 이어지고, 브라우저에 남은 이전 버전 기록은 가장 최근 것을 찾아 복구합니다. / Progress carries across updates in the same browser, and the newest earlier-version save still in the browser is recovered.
+- **신규 무기 / New guns** — 돌격소총 선다우너, 벨트 기관총 그레이브디거, 그리고 아킴보가 가능한 기관단총 래틀러를 추가했습니다. / Added the Sundowner assault rifle, belt-fed Gravedigger LMG and Akimbo-compatible Rattler SMG.
+- **궁극기 / Ultimates** — 피날레는 탄약 없이 연달아 사격하며, 트위스터는 전방 연사에 360° 사격을 더합니다. / Finale fires without spending ammo, and Twister adds a 360° sweep to the cone volley.
+- **조작과 저장 / Controls and saves** — 발차기는 V, 우클릭은 특전 또는 트윈팽의 썬더입니다. 기존 레벨 보상은 데드아이 토큰으로 지급합니다. / Kick with V. RMB uses the equipped perk or TwinFangs Thunder. Existing level milestones grant Deadeye tokens.
+- **안정성과 밸런스 / Stability and balance** — 첫 출격 리소스 미리 불러오기, 와규네이터 마지막 광폭화 단축(29%에서 시작, 받는 피해 +14%), 하이눈 앞손잡이 손가락 윤곽 개선. / Combat assets preload for a smoother first deployment, Wagyunator's final enrage is shorter (starts at 29% HP, +14% damage taken), and the High Noon forend grip is clearer.
+
+---
+
 ## `v0.2.1-alpha` (2026-12-19)
 
 > 상세 문서 / Details: **[PatchNotes/v0.2.1-alpha.md](./PatchNotes/v0.2.1-alpha.md)**
