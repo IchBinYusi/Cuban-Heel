@@ -2,6 +2,18 @@
 
 ---
 
+## `v0.3.1-alpha` (2026-12-21)
+
+> 상세 문서 / Details — [PatchNotes/v0.3.1-alpha.md](./PatchNotes/v0.3.1-alpha.md)
+
+- **새 총 / New guns** — 대구경 리볼버 앤빌과 탄창식 로켓포 롱홀을 추가했습니다. 롱홀은 내 폭발 피해가 없고 로켓 점프가 됩니다. 살롱 러스티에게서 2로 주문합니다. / Added the Anvil heavy revolver and the Longhaul magazine rocket launcher (no self-damage, rocket jumps). Order them from Rusty with 2.
+- **보스 / Bosses** — 크롬 보안관의 전깃줄, 와규네이터의 미사일 줄과 열리는 코어, 로데오 404의 두 번째 광선과 약점 노출. 공격마다 경고와 피하는 법을 표시합니다. / Sheriff live wires, Wagyu-nator missile lanes and exposed core, Rodeo 404's second beam and open snout, with clear warnings for every attack.
+- **탄약·가방 / Ammo and backpack** — 탄약 보급함, 총을 보관하는 I 가방, Shift+클릭 이동, 신화 무기 옵션(폭발·흡혈·맹렬·이중사격). / Ammo depots, a backpack that stores guns, Shift+click transfers and Mythic options.
+- **화면·손맛·소리 / Interface, feel and sound** — 모든 창을 특전 창 스타일로 통일. 피해 숫자 합치기, 공격 예고 유지, 큰 반동. 효과음 전면 교체(CC0·자체 합성), 설정 저장. / Every screen in the perk-board style, merged damage numbers, held attack warnings, punchier recoil, a full western sound remake and saved settings.
+- **수정 / Fixes** — 공장 천장 게이트, 방어전 I 창, 승리 보상 손실, 데드아이 가방 총, 방어전 후 적 탄, 헤비 입구 정체를 고쳤습니다. 신속 장전 연사 버프와 슈퍼히어로 착지를 없앴습니다. / Fixed the factory-roof gate, the raid I window, lost victory rewards, Deadeye firing the stored gun, post-raid projectiles and stalled heavies. Removed the Fast Reload fire-rate bonus and the superhero landing.
+
+---
+
 ## `v0.3.0.2-alpha` (2026-12-20)
 
 > 상세 문서 / Details — [PatchNotes/v0.3.0.2-alpha.md](./PatchNotes/v0.3.0.2-alpha.md)
