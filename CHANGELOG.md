@@ -2,6 +2,18 @@
 
 ---
 
+## `v0.3.3-alpha` (2026-12-21)
+
+> 상세 문서 / Details — [PatchNotes/v0.3.3-alpha.md](./PatchNotes/v0.3.3-alpha.md)
+
+- **9종 무기 통합·최종 개명 / 9-weapon consolidation & renaming** — 1모델=1무기 원칙으로 비신화 리피터→더스트메이커, 코치건→하이 눈으로 통합하고, 트윈팽→페퍼박스, 던→데이브레이크(Daybreak), 롱홀→파우더케그(Powderkeg)로 개명했습니다. 기존 신화 무기는 고유 이름·옵션을 보존합니다. / Consolidated non-mythic Repeater→Dustmaker and Coachgun→High Noon, renamed Twin Fangs→Pepperbox, Dawn→Daybreak, Longhaul→Powderkeg, while preserving existing Mythic weapons as an exception.
+- **페퍼박스·파우더케그·유도 로켓 / Pepperbox, Powderkeg & guided rockets** — 페퍼박스를 단일 3점사로 개편하고 파우더케그 속도(32→58m/s)·신규 발사/폭발음 6종과 데드아이/피날레 3D 유도 로켓(표적 사망 시 직진 폭발, 협소 지형 직선 폴백)을 적용했습니다. / Reworked Pepperbox into a single 3-round burst pistol, boosted Powderkeg speed (32→58m/s) with 6 new SFX, and added 3D homing rockets for Deadeye and Finale.
+- **아킴보 스팀팩·래틀러·표식 / Akimbo Stimpak, Rattler & mark** — 아킴보 우클릭을 스팀팩(3.5초·초당 6% 회복·탄 소모 0·쿨다운 14초)으로 교체하고 래틀러 양손 발사 버그, 표식 중앙 이동, 지옥불 심판관 0발 버그를 수정했습니다. / Replaced Akimbo RMB with Stimpak (3.5s, 6% max HP/s, zero ammo cost, 14s CD), fixed Rattler dual-fire, centered the mark, and fixed the Hellfire Judge 0-round bug.
+- **근접·로프번·선다우너 / Melee, Ropeburn & Sundowner** — 마우스 측면 하단 버튼 근접(WebGL 뒤로가기 차단), 로프번 당기기/돌진 직후 자동 근접 연계(확정 치명타 + 최대 체력 비례 15%/보스 5%), 선다우너 지향사격 정확도 상향을 반영했습니다. / Added mouse side-button melee (with WebGL Back guard), Ropeburn auto melee follow-ups (guaranteed crit + 15%/5% max HP), and Sundowner hip-fire accuracy buffs.
+- **UI·살롱·인벤토리·특전·설정 / UI, saloon, inventory, perks & settings** — 살롱 3D 특전 게시판 제거, 무기고(`Tab`) 헌터 프로필 및 특전 카드 개편, 전투 중 특전 교체(쿨다운 보존으로 악용 차단), 인벤토리 가로 우선·대형 3D 프리뷰·우클릭 이동·전설/신화 2단계 분해 확인, 설정 10개 자동 저장을 반영했습니다. / Removed the saloon perk board, redesigned Armory (`Tab`), enabled mid-combat perk switching with preserved cooldowns, upgraded inventory previews/RMB transfer/2-step high-rarity salvage, and strengthened settings auto-save.
+
+---
+
 ## `v0.3.2-alpha` (2026-12-21)
 
 > 상세 문서 / Details — [PatchNotes/v0.3.2-alpha.md](./PatchNotes/v0.3.2-alpha.md)
