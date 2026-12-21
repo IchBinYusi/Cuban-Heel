@@ -2,6 +2,19 @@
 
 ---
 
+## `v0.3.2-alpha` (2026-12-21)
+
+> 상세 문서 / Details — [PatchNotes/v0.3.2-alpha.md](./PatchNotes/v0.3.2-alpha.md)
+
+- **로프번 특전 / Ropeburn perk** — 우클릭 올가미(고정 앵커 이동·소형 적 끌기·헤비/보스 돌진 발차기), Q 다이너마이트(공중 폭파·자해 없음), 해금 기술 5종, 공중 폭격 궁극기를 추가했습니다. 평지 충격파 오발동, 보스 래치 스턴(0.15초), 트윈팽 HUD 오안내를 고쳤습니다. / Added the RMB lasso, Q dynamite (air detonation, no self-damage), 5 skills, and the Air Raid ultimate. Fixed flat-zip shockwaves, boss latch stun (0.15s), and TwinFangs HUD hints.
+- **무기 1자루 장착·비상탄 / Single weapon slot & emergency ammo** — 장착 슬롯을 1칸으로 줄이고 구 3슬롯·100개 초과 보관함을 무손실 이전했습니다. 탄 고갈 시 비상탄을 지급하고, 패배 시 확보 무기를 먼저 재장착합니다. / Reduced equipped slots to 1 with lossless legacy migration, added dry-ammo emergency supply, and re-equip banked guns before granting a starter on loss.
+- **인벤토리·UI 간소화 / Simplified UI** — I 창의 비교·72 HP·상시 설명을 제거하고 권총류를 2×1(회전 가능)로 맞췄습니다. 무기 세부 스펙은 호버 툴팁으로만 보입니다. / Removed I-window comparisons, 72 HP, and permanent hints; pistols are now 2×1 rotatable; full weapon stats moved to hover tooltips.
+- **단층 살롱 / Single-story saloon** — 2층·계단을 제거하고 목조 트러스·소품·조명으로 밀도를 채웠습니다. 1.4배 수배 게시판을 정면에 배치하고 클릭 영역을 맞췄습니다. / Removed the mezzanine and stairs, added trusses and props, and centered a 1.4× wanted board with aligned click zones.
+- **헤비 3종 머신건 / Heavy MGs** — 오버타임(훑는 연사)·레일브레이커(무거운 점사)·갤로우즈(빠른 짧은 연사)에 그레이브디거를 장착하고 예고 링·예광탄·취소 처리를 추가했습니다. / Equipped all three heavies with Gravedigger MGs, muzzle warnings, tracers, and full cancel paths.
+- **래틀러 / Rattler** — 장전을 2.05초로 늘리고 개머리판 가시화와 측면 탄창 파지를 적용했습니다. / Extended reload to 2.05s, kept the stock visible, and changed the left hand to a side magazine grip.
+
+---
+
 ## `v0.3.1-alpha` (2026-12-21)
 
 > 상세 문서 / Details — [PatchNotes/v0.3.1-alpha.md](./PatchNotes/v0.3.1-alpha.md)
